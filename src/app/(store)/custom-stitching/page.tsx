@@ -148,8 +148,8 @@ export default function CustomStitchingPage() {
       setSubmitted(true);
 
       // Open WhatsApp with the enquiry
-      const phone = process.env.NEXT_PUBLIC_BUSINESS_WHATSAPP || "919345977432";
-      const message = `Hi! I'd like to enquire about custom stitching.\n\nMobile: ${data.phone}${data.email ? `\nEmail: ${data.email}` : ""}${data.requirements ? `\n\nRequirements: ${data.requirements}` : ""}`;
+      const phone = "918925171946";
+      const message = `Hi! I'd like to enquire about custom stitching.\n\n*Mobile:* ${data.phone}${data.email ? `\n*Email:* ${data.email}` : ""}${data.requirements ? `\n*Requirements:* ${data.requirements}` : ""}`;
       const url = getWhatsAppUrl(formatPhoneForWhatsApp(phone), message);
       window.open(url, "_blank");
     } catch (err) {
