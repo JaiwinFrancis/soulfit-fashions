@@ -308,8 +308,8 @@ export default function Footer({ settings }: { settings?: SiteSettings }) {
             </div>
           </div>
 
-          {/* RIGHT SIDE: 3 NAVIGATION COLUMNS (7 cols on Desktop) */}
-          <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-8 lg:pl-6">
+          {/* RIGHT SIDE: NAVIGATION COLUMNS (2 cols on Mobile/Tablet, 3 cols on Desktop) */}
+          <div className="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-8 lg:pl-6">
             
             {/* COLUMN 2: SHOP */}
             <div>
