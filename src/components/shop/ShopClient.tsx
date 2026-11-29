@@ -39,7 +39,6 @@ export default function ShopClient({
 }: ShopClientProps) {
   const router = useRouter();
   const [filtersOpen, setFiltersOpen] = useState(false);
-  const [priceExpanded, setPriceExpanded] = useState(true);
   const [categoryExpanded, setCategoryExpanded] = useState(true);
 
   const updateFilter = (key: string, value: string) => {
@@ -157,45 +156,6 @@ export default function ShopClient({
                       )}
                     >
                       {cat.name}
-                    </button>
-                  ))}
-                </div>
-              )}
-            </div>
-
-            <div className="divider-gold opacity-30 my-4" />
-
-            {/* Price Range */}
-            <div>
-              <button
-                onClick={() => setPriceExpanded(!priceExpanded)}
-                className="flex items-center justify-between w-full font-heading text-base text-[#111111] mb-3"
-              >
-                Price Range
-                {priceExpanded ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
-              </button>
-              {priceExpanded && (
-                <div className="flex flex-col gap-1">
-                  {[
-                    { label: "Under ₹500", min: "", max: "500" },
-                    { label: "₹500 – ₹1,000", min: "500", max: "1000" },
-                    { label: "₹1,000 – ₹2,000", min: "1000", max: "2000" },
-                    { label: "₹2,000 – ₹5,000", min: "2000", max: "5000" },
-                    { label: "Above ₹5,000", min: "5000", max: "" },
-                  ].map((range) => (
-                    <button
-                      key={range.label}
-                      onClick={() => {
-                        const params = new URLSearchParams(window.location.search);
-                        if (range.min) params.set("minPrice", range.min);
-                        else params.delete("minPrice");
-                        if (range.max) params.set("maxPrice", range.max);
-                        else params.delete("maxPrice");
-                        router.push(`/shop?${params.toString()}`);
-                      }}
-                      className="text-left text-sm py-1.5 text-[#777777] hover:text-[#D6B46A] transition-colors"
-                    >
-                      {range.label}
                     </button>
                   ))}
                 </div>
