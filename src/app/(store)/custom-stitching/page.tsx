@@ -148,7 +148,7 @@ export default function CustomStitchingPage() {
       setSubmitted(true);
 
       // Open WhatsApp with the enquiry
-      const phone = process.env.NEXT_PUBLIC_BUSINESS_WHATSAPP || "919999999999";
+      const phone = process.env.NEXT_PUBLIC_BUSINESS_WHATSAPP || "919345977432";
       const message = `Hi! I'd like to enquire about custom stitching.\n\nMobile: ${data.phone}${data.email ? `\nEmail: ${data.email}` : ""}${data.requirements ? `\n\nRequirements: ${data.requirements}` : ""}`;
       const url = getWhatsAppUrl(formatPhoneForWhatsApp(phone), message);
       window.open(url, "_blank");

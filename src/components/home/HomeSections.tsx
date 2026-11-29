@@ -319,7 +319,7 @@ export function CustomStitchingBanner() {
 // WHATSAPP FLOAT
 // ============================================================
 export function WhatsAppFloat() {
-  const phone = process.env.NEXT_PUBLIC_BUSINESS_WHATSAPP || "919999999999";
+  const phone = process.env.NEXT_PUBLIC_BUSINESS_WHATSAPP || "919345977432";
   return (
     <a
       href={`https://wa.me/${phone}?text=Hi%2C%20I%27m%20interested%20in%20your%20collection!`}

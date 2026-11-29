@@ -28,12 +28,12 @@ export interface SiteSettings {
 export const DEFAULT_SITE_SETTINGS: SiteSettings = {
   general: {
     business_name: "Soulfit Fashions",
-    business_email: "support@soulfitfashions.com",
-    business_phone: "+91 98765 43210",
-    business_whatsapp: "919999999999",
-    business_address: "Fashion Boulevard, MG Road, Bangalore, Karnataka 560001",
-    social_instagram: "https://instagram.com/soulfitfashions",
-    social_facebook: "https://facebook.com/soulfitfashions",
+    business_email: "soulfit.fashions@gmail.com",
+    business_phone: "+91 93459 77432",
+    business_whatsapp: "919345977432",
+    business_address: "Soulfit Fashions Boutique, Bangalore",
+    social_instagram: "https://www.instagram.com/soulfit.fashions?cnvx=MW9rcWNhNXU5NDRidw==",
+    social_facebook: "",
     announcement: "Free Shipping on Orders Above ₹999 | Cash on Delivery Available",
     announcement_active: true,
   },

@@ -10,10 +10,11 @@ export const metadata = {
 
 export default async function ContactPage() {
   const settings = await getSiteSettings();
-  const phone = settings.general.business_phone || "+91 98765 43210";
-  const whatsapp = settings.general.business_whatsapp || "919999999999";
-  const email = settings.general.business_email || "support@soulfitfashions.com";
-  const address = settings.general.business_address || "Fashion Boulevard, MG Road, Bangalore, Karnataka 560001";
+  const phone = settings.general.business_phone || "+91 93459 77432";
+  const whatsapp = settings.general.business_whatsapp || "919345977432";
+  const email = settings.general.business_email || "soulfit.fashions@gmail.com";
+  const address = settings.general.business_address || "Soulfit Fashions Boutique, Bangalore";
+  const mapUrl = "https://maps.app.goo.gl/QLoMHY8PwXb9GBS39";
   const whatsappUrl = getWhatsAppUrl(formatPhoneForWhatsApp(whatsapp), "Hi! I would like to enquire about your collection.");
 
   return (
@@ -72,7 +73,14 @@ export default async function ContactPage() {
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-[#111111]">Boutique Address</p>
-                  <p className="text-xs text-[#777777]">{address}</p>
+                  <a
+                    href={mapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-xs text-[#777777] hover:text-[#D6B46A] transition-colors underline-offset-2 hover:underline"
+                  >
+                    {address} (View on Google Maps)
+                  </a>
                 </div>
               </div>
             </div>

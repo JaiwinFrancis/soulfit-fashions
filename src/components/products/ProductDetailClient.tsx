@@ -105,7 +105,7 @@ export default function ProductDetailClient({
     }, 300);
   };
 
-  const phone = process.env.NEXT_PUBLIC_BUSINESS_WHATSAPP || "919999999999";
+  const phone = process.env.NEXT_PUBLIC_BUSINESS_WHATSAPP || "919345977432";
   const whatsappUrl = getWhatsAppUrl(
     formatPhoneForWhatsApp(phone),
     `Hi! I'm interested in: ${product.name} (${formatPrice(current)}). Link: ${process.env.NEXT_PUBLIC_APP_URL}/shop/${product.slug}`

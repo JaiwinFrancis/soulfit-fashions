@@ -30,16 +30,17 @@ export default function Footer({ settings }: { settings?: SiteSettings }) {
   const whatsapp =
     settings?.general?.business_whatsapp ||
     process.env.NEXT_PUBLIC_BUSINESS_WHATSAPP ||
-    "919443642070";
-  const phone = settings?.general?.business_phone || "+91 94436 42070";
+    "919345977432";
+  const phone = settings?.general?.business_phone || "+91 93459 77432";
   const email =
-    settings?.general?.business_email || "support@soulfitfashions.com";
+    settings?.general?.business_email || "soulfit.fashions@gmail.com";
   const address =
     settings?.general?.business_address ||
-    "Fashion Boulevard, MG Road, Bengaluru, Karnataka 560001";
-  const instagram = settings?.general?.social_instagram || "https://instagram.com/soulfitfashions";
-  const facebook = settings?.general?.social_facebook || "https://facebook.com/soulfitfashions";
-  const pinterest = "https://pinterest.com/soulfitfashions";
+    "Soulfit Fashions, Bangalore";
+  const mapUrl = "https://maps.app.goo.gl/QLoMHY8PwXb9GBS39";
+  const instagram =
+    settings?.general?.social_instagram ||
+    "https://www.instagram.com/soulfit.fashions?cnvx=MW9rcWNhNXU5NDRidw==";
 
   return (
     <footer
@@ -292,7 +293,14 @@ export default function Footer({ settings }: { settings?: SiteSettings }) {
               </div>
               <div className="flex items-start gap-3">
                 <MapPin size={14} className="text-[#D6A84F] mt-1 shrink-0" />
-                <span className="leading-relaxed">{address}</span>
+                <a
+                  href={mapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="leading-relaxed hover:text-[#FFFFFF] transition-colors"
+                >
+                  {address}
+                </a>
               </div>
             </div>
           </div>

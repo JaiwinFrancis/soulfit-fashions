@@ -11,7 +11,7 @@ export default async function AdminEnquiriesPage() {
     .select("*")
     .order("created_at", { ascending: false });
 
-  const whatsapp = process.env.NEXT_PUBLIC_BUSINESS_WHATSAPP || "919999999999";
+  const whatsapp = process.env.NEXT_PUBLIC_BUSINESS_WHATSAPP || "919345977432";
 
   return (
     <div>
