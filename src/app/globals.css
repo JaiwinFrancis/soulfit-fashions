@@ -1,26 +1,172 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-primary: #111111;
+  --color-charcoal: #242424;
+  --color-gold: #D6B46A;
+  --color-gold-light: #E8CC8A;
+  --color-gold-glow: #F5D78A;
+  --color-ivory: #F8F5EF;
+  --color-beige: #EDE5D8;
+  --color-muted: #777777;
+  --color-white: #FFFFFF;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* ===== Scrollbar ===== */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--color-ivory); }
+::-webkit-scrollbar-thumb { background: var(--color-gold); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-gold-light); }
+
+/* ===== Base ===== */
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-dm-sans), 'DM Sans', Inter, system-ui, sans-serif;
+  color: var(--color-primary);
+  background: #FFFFFF;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+}
+
+/* ===== Selection ===== */
+::selection {
+  background: var(--color-gold);
+  color: var(--color-primary);
+}
+
+/* ===== Focus ===== */
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+/* ===== Luxury underline animation ===== */
+.underline-gold {
+  position: relative;
+}
+.underline-gold::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--color-gold);
+  transition: width 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.underline-gold:hover::after { width: 100%; }
+
+/* ===== Gold shimmer button effect ===== */
+.btn-gold {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-gold);
+  color: var(--color-primary);
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  transition: all 0.3s ease;
+}
+.btn-gold::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+  transition: left 0.5s ease;
+}
+.btn-gold:hover::before { left: 100%; }
+.btn-gold:hover {
+  background: var(--color-gold-light);
+  box-shadow: 0 4px 20px rgba(214, 180, 106, 0.4);
+}
+
+/* ===== Product card hover ===== */
+.product-card-img {
+  transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.product-card:hover .product-card-img {
+  transform: scale(1.06);
+}
+
+/* ===== Gradient divider ===== */
+.divider-gold {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+}
+
+/* ===== Announcement bar ===== */
+.announcement-bar {
+  background: var(--color-primary);
+  color: var(--color-gold);
+  font-family: var(--font-dm-sans), sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+/* ===== Overlay fade ===== */
+.overlay-fade {
+  background: linear-gradient(to top, rgba(17,17,17,0.6) 0%, transparent 60%);
+}
+
+/* ===== Reduced motion ===== */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* ===== Input base ===== */
+.input-luxury {
+  background: transparent;
+  border: 1px solid #E0D8CC;
+  border-radius: 2px;
+  padding: 12px 16px;
+  font-family: var(--font-dm-sans), sans-serif;
+  font-size: 0.875rem;
+  color: var(--color-primary);
+  transition: border-color 0.3s ease;
+  width: 100%;
+}
+.input-luxury:focus {
+  outline: none;
+  border-color: var(--color-gold);
+}
+.input-luxury::placeholder { color: var(--color-muted); }
+
+/* ===== Cart drawer overlay ===== */
+.cart-overlay {
+  background: rgba(17, 17, 17, 0.5);
+  backdrop-filter: blur(4px);
+}
+
+/* ===== Skeleton loader ===== */
+.skeleton {
+  background: linear-gradient(90deg, #f0ebe3 25%, #e5ddd3 50%, #f0ebe3 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
 }

@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local persistent settings & overrides
+.local_settings.json
+.local_product_overrides.json
+*.txt
+scratch_*.js
