@@ -165,23 +165,15 @@ export default function MagneticCarousel({
         const blurred = open !== null && !isOpen;
         const f = factors[i] ?? 0;
 
-        return (
+        const cardContent = (
           <div
-            key={item.id || i}
-            onClick={(e) => {
-              e.stopPropagation();
-              if (isOpen) close();
-              else setOpen(i);
-            }}
-            className="group relative flex-none rounded-xl overflow-hidden cursor-pointer shadow-lg select-none border border-[#D6B46A]/20 transition-all"
+            className="group relative flex-none rounded-xl overflow-hidden cursor-pointer shadow-lg select-none border border-[#D6B46A]/20 hover:border-[#D6A84F] transition-all"
             style={{
               width,
               height,
               transition: barTransition,
               willChange: "width, height",
-              zIndex: isOpen ? 30 : 20,
-              filter: blurred ? `blur(${blur}px)` : "none",
-              opacity: blurred ? 0.45 : 1,
+              zIndex: 20,
               backgroundColor: "#161616",
               backgroundImage: `url(${item.src})`,
               backgroundSize: "cover",
@@ -190,15 +182,15 @@ export default function MagneticCarousel({
             }}
           >
             {/* Dark gradient overlay for readability */}
-            <div className={`absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent transition-opacity duration-300 ${isOpen || f > 0.3 ? "opacity-95" : "opacity-60"}`} />
+            <div className={`absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent transition-opacity duration-300 ${f > 0.3 ? "opacity-95" : "opacity-60"}`} />
 
             {/* Accent Border Sheen */}
-            <div className={`absolute inset-0 border rounded-xl pointer-events-none transition-colors duration-300 ${isOpen ? "border-[#D6B46A] shadow-[0_0_25px_rgba(214,180,106,0.3)]" : "border-[#D6B46A]/10 group-hover:border-[#D6B46A]/40"}`} />
+            <div className="absolute inset-0 border rounded-xl pointer-events-none transition-colors duration-300 border-[#D6B46A]/10 group-hover:border-[#D6A84F]/80 group-hover:shadow-[0_0_20px_rgba(214,168,79,0.35)]" />
 
             {/* Product Details Tag on Hover / Magnify */}
             <div
-              className={`absolute bottom-0 inset-x-0 p-4 flex flex-col justify-end transition-opacity duration-300 ${
-                isOpen || f > 0.35 ? "opacity-100 translate-y-0" : "opacity-0 translate-y-2 pointer-events-none"
+              className={`absolute bottom-0 inset-x-0 p-4 flex flex-col justify-end transition-all duration-300 ${
+                f > 0.35 ? "opacity-100 translate-y-0" : "opacity-0 translate-y-2 pointer-events-none"
               }`}
             >
               {item.category && (
@@ -207,7 +199,7 @@ export default function MagneticCarousel({
                 </span>
               )}
               {item.title && (
-                <h4 className="font-heading text-sm sm:text-base text-[#F8F5EF] line-clamp-1 font-semibold mt-0.5">
+                <h4 className="font-heading text-sm sm:text-base text-[#F8F5EF] line-clamp-1 font-semibold mt-0.5 group-hover:text-[#F2C46D] transition-colors">
                   {item.title}
                 </h4>
               )}
@@ -225,23 +217,14 @@ export default function MagneticCarousel({
                 </div>
               )}
 
-              {/* View product link when card is opened */}
-              {isOpen && item.href && (
-                <div className="mt-3 pt-3 border-t border-[#D6B46A]/20 flex items-center justify-between">
-                  <Link
-                    href={item.href}
-                    onClick={(e) => e.stopPropagation()}
-                    className="btn-gold px-4 py-2 rounded-full text-xs font-medium inline-flex items-center gap-1.5 shadow-[0_2px_12px_rgba(214,180,106,0.3)] hover:scale-105 transition-transform"
-                  >
-                    View Product <ArrowUpRight size={14} />
-                  </Link>
-                  <span className="text-[11px] text-[#A09080]">Click to close</span>
-                </div>
-              )}
+              <div className="mt-2.5 pt-2 border-t border-[#D6B46A]/20 flex items-center text-[11px] text-[#E8C87A] font-medium gap-1 group-hover:underline">
+                <span>View Product</span>
+                <ArrowUpRight size={13} />
+              </div>
             </div>
 
             {/* Collapsed subtle tag */}
-            {!isOpen && f <= 0.35 && item.title && (
+            {f <= 0.35 && item.title && (
               <div className="absolute bottom-3 inset-x-2 text-center pointer-events-none">
                 <span className="text-[10px] font-heading text-[#F8F5EF]/80 line-clamp-1 px-1 bg-black/40 rounded backdrop-blur-xs">
                   {item.title}
@@ -249,6 +232,14 @@ export default function MagneticCarousel({
               </div>
             )}
           </div>
+        );
+
+        return item.href ? (
+          <Link key={item.id || i} href={item.href} className="inline-block outline-none">
+            {cardContent}
+          </Link>
+        ) : (
+          <div key={item.id || i}>{cardContent}</div>
         );
       })}
     </div>
