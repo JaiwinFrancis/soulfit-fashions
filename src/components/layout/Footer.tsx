@@ -285,8 +285,11 @@ export default function Footer({ settings }: { settings?: SiteSettings }) {
               <div className="flex items-center gap-3">
                 <Mail size={14} className="text-[#D6A84F] shrink-0" />
                 <a
-                  href={`mailto:${email}`}
+                  href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="hover:text-[#FFFFFF] transition-colors"
+                  title="Compose in Gmail"
                 >
                   {email}
                 </a>

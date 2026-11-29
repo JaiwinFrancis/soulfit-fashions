@@ -63,7 +63,15 @@ export default async function ContactPage() {
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-[#111111]">Email Enquiries</p>
-                  <a href={`mailto:${email}`} className="text-xs text-[#777777] hover:text-[#D6B46A] transition-colors">{email}</a>
+                  <a
+                    href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-xs text-[#777777] hover:text-[#D6B46A] transition-colors"
+                    title="Compose in Gmail"
+                  >
+                    {email}
+                  </a>
                 </div>
               </div>
 
