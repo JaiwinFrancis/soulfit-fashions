@@ -137,20 +137,19 @@ export default function CustomStitchingPage() {
   const onSubmit = async (data: EnquiryInput) => {
     setLoading(true);
     try {
-      const res = await fetch("/api/enquiries", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data),
-      });
-      const result = await res.json();
-      if (!res.ok) throw new Error(result.error || "Submission failed");
-
-      setSubmitted(true);
-
-      // Open WhatsApp with the enquiry
+      // Open WhatsApp directly with the entered details
       const phone = "918925171946";
       const message = `Hi! I'd like to enquire about custom stitching.\n\n*Mobile:* ${data.phone}${data.email ? `\n*Email:* ${data.email}` : ""}${data.requirements ? `\n*Requirements:* ${data.requirements}` : ""}`;
       const url = getWhatsAppUrl(formatPhoneForWhatsApp(phone), message);
+
+      // Save enquiry to database in background
+      fetch("/api/enquiries", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      }).catch((err) => console.warn("Enquiry background sync:", err));
+
+      setSubmitted(true);
       window.open(url, "_blank");
     } catch (err) {
       toast.error(err instanceof Error ? err.message : "Failed to submit");

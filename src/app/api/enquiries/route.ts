@@ -33,33 +33,41 @@ export async function POST(request: NextRequest) {
 
     const { phone, email, requirements } = parsed.data;
 
-    // Check for duplicate in last 5 minutes
-    const adminClient = await createAdminClient();
-    const fiveMinutesAgo = new Date(Date.now() - 5 * 60 * 1000).toISOString();
-    const { data: existing } = await adminClient
-      .from("enquiries")
-      .select("id")
-      .eq("phone", phone)
-      .gte("created_at", fiveMinutesAgo)
-      .single();
+    // Check if Supabase is connected; if not or if error occurs, do not block WhatsApp flow
+    const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
+    const isSupabaseConfigured = supabaseUrl && !supabaseUrl.includes("your-project");
 
-    if (existing) {
-      return NextResponse.json(
-        { error: "An enquiry from this number was already submitted recently" },
-        { status: 409 }
-      );
-    }
+    if (isSupabaseConfigured) {
+      try {
+        const adminClient = await createAdminClient();
+        const fiveMinutesAgo = new Date(Date.now() - 5 * 60 * 1000).toISOString();
+        const { data: existing } = await adminClient
+          .from("enquiries")
+          .select("id")
+          .eq("phone", phone)
+          .gte("created_at", fiveMinutesAgo)
+          .single();
 
-    const { error } = await adminClient.from("enquiries").insert({
-      phone,
-      email: email || null,
-      requirements: requirements || null,
-      status: "pending",
-    });
+        if (existing) {
+          return NextResponse.json(
+            { error: "An enquiry from this number was already submitted recently" },
+            { status: 409 }
+          );
+        }
 
-    if (error) {
-      console.error("Enquiry insertion error:", error);
-      return NextResponse.json({ error: "Failed to save enquiry" }, { status: 500 });
+        const { error } = await adminClient.from("enquiries").insert({
+          phone,
+          email: email || null,
+          requirements: requirements || null,
+          status: "pending",
+        });
+
+        if (error) {
+          console.warn("Supabase enquiry insertion note (fallback enabled):", error.message);
+        }
+      } catch (dbErr) {
+        console.warn("Database connection note:", dbErr);
+      }
     }
 
     submissionCache.set(ip, Date.now());
