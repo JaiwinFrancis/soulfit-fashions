@@ -255,32 +255,6 @@ export default function Footer({ settings }: { settings?: SiteSettings }) {
                 </svg>
               </a>
 
-              {/* Facebook */}
-              <a
-                href={facebook}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full border border-[#D6A84F]/60 flex items-center justify-center text-[#D6A84F] hover:bg-[#D6A84F] hover:text-[#080808] hover:border-[#D6A84F] transition-all duration-300 hover:scale-105 shadow-xs"
-                aria-label="Facebook"
-              >
-                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
-                </svg>
-              </a>
-
-              {/* Pinterest */}
-              <a
-                href={pinterest}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full border border-[#D6A84F]/60 flex items-center justify-center text-[#D6A84F] hover:bg-[#D6A84F] hover:text-[#080808] hover:border-[#D6A84F] transition-all duration-300 hover:scale-105 shadow-xs"
-                aria-label="Pinterest"
-              >
-                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                  <path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345-.09.375-.291 1.199-.334 1.357-.057.24-.19.291-.437.175-1.631-.758-2.65-3.138-2.65-5.052 0-4.113 2.989-7.89 8.621-7.89 4.526 0 8.044 3.226 8.044 7.538 0 4.498-2.836 8.118-6.772 8.118-1.322 0-2.564-.687-2.991-1.498l-.814 3.107c-.294 1.131-1.089 2.548-1.621 3.421 1.229.38 2.535.586 3.89.586 6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z" />
-                </svg>
-              </a>
-
               {/* WhatsApp */}
               <a
                 href={`https://wa.me/${whatsapp}`}
