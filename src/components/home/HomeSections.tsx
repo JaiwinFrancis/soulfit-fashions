@@ -64,9 +64,31 @@ export function HeroSection() {
 
       {/* Content Container */}
       <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28 w-full">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
-          {/* Left Half: Content */}
-          <div className="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 items-center">
+          {/* Logo Showcase: First on mobile (order-1), second on desktop (lg:order-2, lg:col-span-5) */}
+          <div className="order-1 lg:order-2 lg:col-span-5 flex items-center justify-center">
+            <motion.div
+              initial={{ opacity: 0, scale: 0.85, y: -10 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] }}
+              className="relative flex items-center justify-center"
+            >
+              {/* Gold radiant glow backlight behind logo */}
+              <div className="w-56 h-56 sm:w-80 sm:h-80 md:w-96 md:h-96 rounded-full bg-[#D6B46A]/25 blur-3xl absolute inset-0 m-auto animate-pulse" />
+              <div className="relative w-48 h-48 sm:w-64 sm:h-64 md:w-80 md:h-80 lg:w-96 lg:h-96">
+                <Image
+                  src="/hero-logo.png"
+                  alt="Soulfit Fashions Logo"
+                  fill
+                  className="object-contain drop-shadow-[0_0_50px_rgba(214,180,106,0.65)]"
+                  priority
+                />
+              </div>
+            </motion.div>
+          </div>
+
+          {/* Content: Second on mobile (order-2), first on desktop (lg:order-1, lg:col-span-7) */}
+          <div className="order-2 lg:order-1 lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left">
             {/* Pill Badge */}
             <motion.div
               initial={{ opacity: 0, y: 16 }}
@@ -141,28 +163,6 @@ export function HeroSection() {
                   <p className="text-[11px] sm:text-xs text-[#8E8679] mt-0.5 uppercase tracking-wider">{stat.label}</p>
                 </div>
               ))}
-            </motion.div>
-          </div>
-
-          {/* Right Half: Logo Showcase */}
-          <div className="lg:col-span-5 flex items-center justify-center">
-            <motion.div
-              initial={{ opacity: 0, scale: 0.85, x: 20 }}
-              animate={{ opacity: 1, scale: 1, x: 0 }}
-              transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] }}
-              className="relative flex items-center justify-center"
-            >
-              {/* Gold radiant glow backlight behind logo */}
-              <div className="w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-[#D6B46A]/25 blur-3xl absolute inset-0 m-auto animate-pulse" />
-              <div className="relative w-64 h-64 sm:w-80 sm:h-80 md:w-96 md:h-96">
-                <Image
-                  src="/hero-logo.png"
-                  alt="Soulfit Fashions Logo"
-                  fill
-                  className="object-contain drop-shadow-[0_0_50px_rgba(214,180,106,0.65)]"
-                  priority
-                />
-              </div>
             </motion.div>
           </div>
         </div>
