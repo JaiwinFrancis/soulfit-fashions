@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, DM_Sans } from "next/font/google";
+import Script from "next/script";
+import { Cormorant_Garamond, DM_Sans, Plus_Jakarta_Sans } from "next/font/google";
 import { Toaster } from "sonner";
 import "./globals.css";
 
@@ -15,6 +16,13 @@ const dmSans = DM_Sans({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600", "700"],
   variable: "--font-dm-sans",
+  display: "swap",
+});
+
+const plusJakartaSans = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-plus-jakarta",
   display: "swap",
 });
 
@@ -72,8 +80,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning className={`${cormorantGaramond.variable} ${dmSans.variable}`}>
-      <body suppressHydrationWarning className="font-body bg-white text-[#111111] antialiased">
+    <html lang="en" suppressHydrationWarning className={`scroll-smooth ${cormorantGaramond.variable} ${dmSans.variable} ${plusJakartaSans.variable}`}>
+      <body suppressHydrationWarning className="font-sans bg-[#FAF8F5] text-[#1A1614] antialiased">
+        <Script src="/extension-guard.js" strategy="beforeInteractive" />
         {children}
         <Toaster
           position="top-right"

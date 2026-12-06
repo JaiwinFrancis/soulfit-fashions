@@ -35,6 +35,8 @@ const config: Config = {
       fontFamily: {
         heading: ["var(--font-cormorant)", "Garamond", "Georgia", "serif"],
         body: ["var(--font-dm-sans)", "Inter", "system-ui", "sans-serif"],
+        serif: ["var(--font-cormorant)", "Cormorant Garamond", "Georgia", "serif"],
+        sans: ["var(--font-plus-jakarta)", "var(--font-dm-sans)", "Plus Jakarta Sans", "system-ui", "sans-serif"],
       },
       fontSize: {
         "display-xl": ["4.5rem", { lineHeight: "1.1", letterSpacing: "-0.02em" }],
