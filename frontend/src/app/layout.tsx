@@ -81,7 +81,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning className={`scroll-smooth ${cormorantGaramond.variable} ${dmSans.variable} ${plusJakartaSans.variable}`}>
-      <body suppressHydrationWarning className="font-sans bg-[#FAF8F5] text-[#1A1614] antialiased">
+      <body suppressHydrationWarning className="font-sans bg-[#FBF5E6] text-[#111111] antialiased selection:bg-[#E8CC8A] selection:text-[#111111]">
         <Script src="/extension-guard.js" strategy="beforeInteractive" />
         {children}
         <Toaster

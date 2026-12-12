@@ -2,10 +2,10 @@ import Image from 'next/image';
 
 export default function Footer() {
   return (
-    <footer className="bg-[#8E172E] text-white">
+    <footer className="bg-[#111111] text-[#FAF3E0] border-t border-[#E8CC8A]/20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-12">
         {/* Top Editorial Banner Row */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-12 border-b border-white/15">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-12 border-b border-[#E8CC8A]/20">
           <div>
             <h2 className="font-serif text-4xl sm:text-5xl font-medium leading-[1.08] tracking-tight text-white">
               Woven with heritage.
@@ -128,7 +128,7 @@ export default function Footer() {
         </div>
 
         {/* Quiet Copyright Strip */}
-        <div className="pt-8 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/65">
+        <div className="pt-8 border-t border-[#E8CC8A]/20 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#E8DFC8]/70">
           <p>© 2026 Soulfit Fashions. All rights reserved.</p>
           <p>Silk Mark Certified · Handloom Mark of India</p>
         </div>

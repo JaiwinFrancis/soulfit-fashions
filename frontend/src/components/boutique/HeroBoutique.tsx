@@ -26,13 +26,13 @@ function SilkCurtainPanel({ side }: { side: 'left' | 'right' }) {
 
   return (
     <div
-      className={`relative w-full h-full overflow-hidden bg-[#630816] ${
+      className={`relative w-full h-full overflow-hidden bg-[#111111] ${
         isLeft
           ? 'border-r-[3px] border-[#E7C268]'
           : 'border-l-[3px] border-[#E7C268]'
       }`}
     >
-      {/* Rich Pleated Crimson Silk Satin Folds (SVG high-craft lighting) */}
+      {/* Rich Pleated Obsidian Black Silk Satin Folds (SVG high-craft lighting) */}
       <svg
         viewBox="0 0 600 900"
         preserveAspectRatio="none"
@@ -41,24 +41,24 @@ function SilkCurtainPanel({ side }: { side: 'left' | 'right' }) {
       >
         <defs>
           <linearGradient id={`${uid}-folds`} x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#3B040D" />
-            <stop offset="10%" stopColor="#A6142A" />
-            <stop offset="18%" stopColor="#DC2B43" />
-            <stop offset="25%" stopColor="#5E0815" />
-            <stop offset="36%" stopColor="#B81931" />
-            <stop offset="44%" stopColor="#E4344B" />
-            <stop offset="53%" stopColor="#4A0510" />
-            <stop offset="65%" stopColor="#B1162E" />
-            <stop offset="73%" stopColor="#DF2F46" />
-            <stop offset="82%" stopColor="#580714" />
-            <stop offset="92%" stopColor="#B91A32" />
-            <stop offset="100%" stopColor="#41040E" />
+            <stop offset="0%" stopColor="#070706" />
+            <stop offset="10%" stopColor="#1B1813" />
+            <stop offset="18%" stopColor="#2A241C" />
+            <stop offset="25%" stopColor="#0E0D0B" />
+            <stop offset="36%" stopColor="#201C16" />
+            <stop offset="44%" stopColor="#2F281F" />
+            <stop offset="53%" stopColor="#0A0908" />
+            <stop offset="65%" stopColor="#1D1A14" />
+            <stop offset="73%" stopColor="#2B251C" />
+            <stop offset="82%" stopColor="#0D0C0A" />
+            <stop offset="92%" stopColor="#221E17" />
+            <stop offset="100%" stopColor="#080807" />
           </linearGradient>
 
           <radialGradient id={`${uid}-glow`} cx="50%" cy="32%" r="65%">
-            <stop offset="0%" stopColor="#FF9A52" stopOpacity="0.28" />
-            <stop offset="55%" stopColor="#B81931" stopOpacity="0.06" />
-            <stop offset="100%" stopColor="#1A0206" stopOpacity="0.6" />
+            <stop offset="0%" stopColor="#E8CC8A" stopOpacity="0.22" />
+            <stop offset="55%" stopColor="#C9A34E" stopOpacity="0.06" />
+            <stop offset="100%" stopColor="#050504" stopOpacity="0.72" />
           </radialGradient>
 
           <linearGradient id={`${uid}-zari`} x1="0%" y1="0%" x2="100%" y2="100%">
@@ -102,8 +102,8 @@ function SilkCurtainPanel({ side }: { side: 'left' | 'right' }) {
               ? 'M0 0 H600 V155 Q480 185 360 155 Q240 125 120 165 Q50 185 0 150 Z'
               : 'M0 0 H600 V150 Q550 185 480 165 Q360 125 240 155 Q120 185 0 155 Z'
           }
-          fill="#6B0A1A"
-          fillOpacity="0.92"
+          fill="#14110D"
+          fillOpacity="0.94"
         />
         <path
           d={
@@ -190,7 +190,7 @@ export default function HeroBoutique() {
     <section
       ref={sectionRef}
       id="top"
-      className="relative w-full min-h-[94vh] lg:min-h-[98vh] flex flex-col justify-end overflow-hidden bg-[#16090B]"
+      className="relative w-full min-h-[94vh] lg:min-h-[98vh] flex flex-col justify-end overflow-hidden bg-[#0C0B09]"
     >
       {/* Heavy Kanjivaram Silk Curtain Reveal (Exact 00:00 Drama) */}
       <AnimatePresence>
@@ -243,7 +243,7 @@ export default function HeroBoutique() {
               transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
               className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none"
             >
-              <div className="px-10 py-7 border border-[#F2D27C]/70 bg-[#4A0612]/88 backdrop-blur-md text-center shadow-[0_20px_70px_rgba(0,0,0,0.6)] flex flex-col items-center">
+              <div className="px-10 py-7 border border-[#F2D27C]/70 bg-[#111111]/90 backdrop-blur-md text-center shadow-[0_20px_70px_rgba(0,0,0,0.6)] flex flex-col items-center">
                 <div className="relative w-20 h-20 sm:w-24 sm:h-24 mb-3">
                   <Image
                     src="/hero-logo.png"
@@ -284,10 +284,10 @@ export default function HeroBoutique() {
           className="absolute inset-0"
           style={{
             background:
-              'radial-gradient(circle at 68% 28%, rgba(255,210,120,0.16) 0%, rgba(18,8,10,0.28) 55%, rgba(16,6,8,0.88) 100%)',
+              'radial-gradient(circle at 68% 28%, rgba(232,204,138,0.18) 0%, rgba(12,11,9,0.34) 55%, rgba(8,7,6,0.90) 100%)',
           }}
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#120709]/92 via-[#120709]/30 to-[#120709]/45" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0A0908]/92 via-[#0A0908]/32 to-[#0A0908]/48" />
       </motion.div>
 
       {/* Hero Editorial Copy with Staggered Entrance & Scroll Parallax */}
@@ -331,11 +331,11 @@ export default function HeroBoutique() {
           >
             <a
               href="#try-the-look"
-              className="inline-flex items-center gap-2.5 px-6 py-3 text-sm font-medium text-[#1A1614] bg-[#FAF8F5] hover:bg-white rounded-full transition-transform duration-200 hover:-translate-y-0.5 shadow-lg whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5C169]"
+              className="inline-flex items-center gap-2.5 px-6 py-3 text-sm font-medium text-[#111111] bg-[#F5E4B8] hover:bg-[#FCEEC8] rounded-full transition-transform duration-200 hover:-translate-y-0.5 shadow-lg whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5C169]"
             >
               <span>Explore the Collection</span>
               <ArrowDownRight
-                className="w-4 h-4 text-[#8E172E]"
+                className="w-4 h-4 text-[#111111]"
                 aria-hidden="true"
               />
             </a>
@@ -350,7 +350,7 @@ export default function HeroBoutique() {
       </motion.div>
 
       {/* Heritage Loom Ticker Ribbon */}
-      <div className="relative z-10 w-full bg-[#6B0E1F]/95 border-t border-[#E4BE67]/35 py-3.5 overflow-hidden">
+      <div className="relative z-10 w-full bg-[#111111]/95 border-t border-[#E8CC8A]/40 py-3.5 overflow-hidden">
         <div className="animate-marquee">
           {[...MARQUEE_ITEMS, ...MARQUEE_ITEMS, ...MARQUEE_ITEMS].map(
             (label, idx) => (

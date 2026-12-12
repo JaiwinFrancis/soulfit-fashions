@@ -62,7 +62,7 @@ export default function BoutiqueExperience() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FAF8F5] text-[#1A1614]">
+    <div className="min-h-screen flex flex-col bg-[#FBF5E6] text-[#111111]">
       <ExtensionErrorGuard />
       <Navbar bagCount={totalCount} onOpenBag={() => setBagOpen(true)} />
 
@@ -94,10 +94,10 @@ export default function BoutiqueExperience() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 12 }}
             transition={{ duration: 0.2 }}
-            className="fixed bottom-5 right-5 z-40 max-w-sm bg-[#1A1614] text-white px-4 py-3 rounded-full shadow-xl flex items-center gap-3 text-xs sm:text-sm"
+            className="fixed bottom-5 right-5 z-40 max-w-sm bg-[#111111] text-[#FAF3E0] border border-[#E8CC8A]/35 px-4 py-3 rounded-full shadow-xl flex items-center gap-3 text-xs sm:text-sm"
           >
-            <span className="w-5 h-5 rounded-full bg-[#16654B] flex items-center justify-center shrink-0">
-              <Check className="w-3 h-3 text-white" aria-hidden="true" />
+            <span className="w-5 h-5 rounded-full bg-[#E8CC8A] flex items-center justify-center shrink-0">
+              <Check className="w-3 h-3 text-[#111111]" aria-hidden="true" />
             </span>
             <span className="truncate">{toastMessage}</span>
             <button

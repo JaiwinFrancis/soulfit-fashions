@@ -60,7 +60,7 @@ function InteractiveSilkPosterCard({
           ? 'transform 0.08s ease-out, box-shadow 0.2s ease-out'
           : 'transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease-out',
       }}
-      className="group relative snap-start shrink-0 w-[268px] sm:w-[300px] h-[460px] rounded-2xl overflow-hidden text-left shadow-md hover:shadow-[0_24px_55px_rgba(26,18,14,0.24)] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8E172E] will-change-transform"
+      className="group relative flex flex-col items-stretch justify-start snap-start shrink-0 w-[268px] sm:w-[300px] h-[460px] rounded-2xl overflow-hidden text-left shadow-md hover:shadow-[0_24px_55px_rgba(17,17,17,0.28)] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A34E] will-change-transform"
     >
       {/* Subtle Woven Zari Texture Backdrop inside Poster Card */}
       <div
@@ -82,17 +82,25 @@ function InteractiveSilkPosterCard({
         }}
       />
 
-      {/* Bold Editorial Color-Blocked Headline Spanning Behind/Above Portrait */}
-      <div className="relative z-10 p-5 pb-0">
+      {/* Bold Editorial Color-Blocked Headline Pinned Cleanly in Solid Top Band */}
+      <div className="relative z-10 w-full px-5 pt-4 pb-2 shrink-0">
         <p
           style={{ color: silk.textColor }}
-          className="text-xs font-medium opacity-85 tracking-wide"
+          className={`text-xs font-medium opacity-95 tracking-wide ${
+            !silk.textColor.startsWith('#2')
+              ? 'drop-shadow-[0_1px_1px_rgba(0,0,0,0.12)]'
+              : ''
+          }`}
         >
           {silk.origin} · {silk.weight}
         </p>
         <h3
           style={{ color: silk.textColor }}
-          className="mt-1 font-sans text-[34px] font-bold leading-[0.9] tracking-[-0.03em] uppercase"
+          className={`mt-1 font-sans text-[25px] sm:text-[28px] font-bold leading-[0.94] tracking-[-0.025em] uppercase ${
+            !silk.textColor.startsWith('#2')
+              ? 'drop-shadow-[0_1px_2px_rgba(0,0,0,0.14)]'
+              : ''
+          }`}
         >
           {silk.titleTop}
           <br />
@@ -100,9 +108,9 @@ function InteractiveSilkPosterCard({
         </h3>
       </div>
 
-      {/* Framed Saree Portrait Rising with Slight Depth Lift */}
+      {/* Framed Saree Portrait Below Headline Band */}
       <div
-        className="absolute inset-x-4 bottom-14 top-[116px] rounded-t-xl overflow-hidden shadow-[0_12px_28px_rgba(0,0,0,0.25)] transition-transform duration-300 group-hover:scale-[1.03]"
+        className="absolute inset-x-4 bottom-14 top-[114px] rounded-t-xl overflow-hidden shadow-[0_12px_28px_rgba(0,0,0,0.25)] transition-transform duration-300 group-hover:scale-[1.03]"
       >
         <Image
           src={silk.image}
@@ -162,16 +170,16 @@ export default function PickASilkSection({
   return (
     <section
       id="pick-a-silk"
-      className="py-20 sm:py-28 bg-[#F4F0E9] border-b border-[#E5DFD5] overflow-hidden"
+      className="py-20 sm:py-28 bg-[#F4E9CF] border-b border-[#E4D3A9] overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-10">
           <div>
-            <p className="text-sm font-medium text-[#6B625A] mb-2">
+            <p className="text-sm font-medium text-[#6B5D45] mb-2">
               Handloom Weave Archive
             </p>
-            <h2 className="font-serif text-4xl sm:text-5xl font-medium text-[#1A1614] tracking-tight">
-              Pick a <span className="italic text-[#8E172E]">Silk</span>
+            <h2 className="font-serif text-4xl sm:text-5xl font-medium text-[#111111] tracking-tight">
+              Pick a <span className="italic text-[#9A721E]">Silk</span>
             </h2>
           </div>
 
@@ -180,7 +188,7 @@ export default function PickASilkSection({
               type="button"
               onClick={() => scrollCards('left')}
               aria-label="Scroll silks left"
-              className="w-11 h-11 rounded-full border border-[#D4CCB8] bg-white text-[#1A1614] hover:border-[#8E172E] hover:text-[#8E172E] flex items-center justify-center transition-colors cursor-pointer"
+              className="w-11 h-11 rounded-full border border-[#D6BE88] bg-[#FFFDF7] text-[#111111] hover:border-[#111111] hover:bg-[#111111] hover:text-[#F5E2B3] flex items-center justify-center transition-colors cursor-pointer"
             >
               <ChevronLeft className="w-5 h-5" aria-hidden="true" />
             </button>
@@ -188,7 +196,7 @@ export default function PickASilkSection({
               type="button"
               onClick={() => scrollCards('right')}
               aria-label="Scroll silks right"
-              className="w-11 h-11 rounded-full border border-[#D4CCB8] bg-white text-[#1A1614] hover:border-[#8E172E] hover:text-[#8E172E] flex items-center justify-center transition-colors cursor-pointer"
+              className="w-11 h-11 rounded-full border border-[#D6BE88] bg-[#FFFDF7] text-[#111111] hover:border-[#111111] hover:bg-[#111111] hover:text-[#F5E2B3] flex items-center justify-center transition-colors cursor-pointer"
             >
               <ChevronRight className="w-5 h-5" aria-hidden="true" />
             </button>
@@ -227,13 +235,13 @@ export default function PickASilkSection({
               exit={{ opacity: 0, scale: 0.94, y: 16 }}
               transition={{ type: 'spring', stiffness: 280, damping: 26 }}
               onClick={(e) => e.stopPropagation()}
-              className="relative w-full max-w-3xl bg-[#FAF8F5] rounded-2xl overflow-hidden shadow-2xl grid grid-cols-1 md:grid-cols-2"
+              className="relative w-full max-w-3xl bg-[#FBF5E6] border border-[#E4D3A9] rounded-2xl overflow-hidden shadow-2xl grid grid-cols-1 md:grid-cols-2"
             >
               <button
                 type="button"
                 onClick={() => setActiveSilk(null)}
                 aria-label="Close silk preview"
-                className="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-white/90 text-[#1A1614] hover:bg-white flex items-center justify-center shadow-sm cursor-pointer"
+                className="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-[#111111]/85 text-[#F5E2B3] hover:bg-[#111111] flex items-center justify-center shadow-sm cursor-pointer"
               >
                 <X className="w-4 h-4" aria-hidden="true" />
               </button>
@@ -259,29 +267,29 @@ export default function PickASilkSection({
 
               <div className="p-6 sm:p-8 flex flex-col justify-between">
                 <div>
-                  <p className="text-xs text-[#6B625A]">
+                  <p className="text-xs text-[#6B5D45]">
                     {activeSilk.origin} · {activeSilk.zari} · {activeSilk.weight}
                   </p>
-                  <h3 className="mt-2 font-serif text-3xl font-semibold text-[#1A1614]">
+                  <h3 className="mt-2 font-serif text-3xl font-semibold text-[#111111]">
                     {activeSilk.fullName}
                   </h3>
-                  <p className="mt-3 text-2xl font-semibold text-[#8E172E] tabular-nums">
+                  <p className="mt-3 text-2xl font-semibold text-[#9A721E] tabular-nums">
                     {FORMAT_INR(activeSilk.price)}
                   </p>
-                  <p className="mt-4 text-sm text-[#5E564F] leading-relaxed">
+                  <p className="mt-4 text-sm text-[#524634] leading-relaxed">
                     {activeSilk.story}
                   </p>
 
-                  <dl className="mt-6 grid grid-cols-2 gap-4 pt-5 border-t border-[#E6E0D5] text-sm">
+                  <dl className="mt-6 grid grid-cols-2 gap-4 pt-5 border-t border-[#E4D3A9] text-sm">
                     <div>
-                      <dt className="text-xs text-[#6B625A]">Length</dt>
-                      <dd className="font-medium text-[#1A1614] mt-0.5">
+                      <dt className="text-xs text-[#6B5D45]">Length</dt>
+                      <dd className="font-medium text-[#111111] mt-0.5">
                         6.2m with blouse piece
                       </dd>
                     </div>
                     <div>
-                      <dt className="text-xs text-[#6B625A]">Authenticity</dt>
-                      <dd className="font-medium text-[#1A1614] mt-0.5">
+                      <dt className="text-xs text-[#6B5D45]">Authenticity</dt>
+                      <dd className="font-medium text-[#111111] mt-0.5">
                         Silk Mark Certified
                       </dd>
                     </div>
@@ -292,7 +300,7 @@ export default function PickASilkSection({
                   <button
                     type="button"
                     onClick={() => handleQuickAdd(activeSilk)}
-                    className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium text-white bg-[#8E172E] hover:bg-[#731124] rounded-full transition-colors cursor-pointer"
+                    className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium text-[#F5E2B3] bg-[#111111] hover:bg-[#262119] rounded-full transition-colors cursor-pointer"
                   >
                     {addedId === activeSilk.id ? (
                       <>

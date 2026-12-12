@@ -72,7 +72,7 @@ export default function TryTheLookSection({
   return (
     <section
       id="try-the-look"
-      className="py-20 sm:py-28 bg-[#FAF8F5] border-b border-[#E7E2D8] overflow-hidden"
+      className="py-20 sm:py-28 bg-[#FBF5E6] border-b border-[#E4D3A9] overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Editorial Intro */}
@@ -84,13 +84,13 @@ export default function TryTheLookSection({
           className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10"
         >
           <div>
-            <p className="text-sm font-medium text-[#6B625A] mb-2">
+            <p className="text-sm font-medium text-[#6B5D45] mb-2">
               Six Moods · Timeless Drapes
             </p>
-            <h2 className="font-serif text-4xl sm:text-5xl font-medium text-[#1A1614] tracking-tight">
-              Try the <span className="italic text-[#8E172E]">Look.</span>
+            <h2 className="font-serif text-4xl sm:text-5xl font-medium text-[#111111] tracking-tight">
+              Try the <span className="italic text-[#9A721E]">Look.</span>
             </h2>
-            <p className="mt-3 text-base text-[#5E564F] max-w-xl">
+            <p className="mt-3 text-base text-[#524634] max-w-xl">
               Curated ensembles styled head to toe. Tap any silhouette to draw
               her into spotlight and inspect every piece.
             </p>
@@ -103,7 +103,7 @@ export default function TryTheLookSection({
                 setSelectedIndex(null);
                 setActivePieceId(null);
               }}
-              className="inline-flex items-center gap-2 self-start md:self-auto px-4 py-2 text-sm font-medium text-[#1A1614] border border-[#D8D1C5] hover:border-[#8E172E] hover:text-[#8E172E] rounded-full transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+              className="inline-flex items-center gap-2 self-start md:self-auto px-4 py-2 text-sm font-medium text-[#111111] border border-[#D6BE88] hover:border-[#111111] hover:bg-[#111111] hover:text-[#F5E2B3] rounded-full transition-colors whitespace-nowrap shrink-0 cursor-pointer"
             >
               <ArrowLeft className="w-4 h-4" aria-hidden="true" />
               <span>All Looks</span>
@@ -112,11 +112,11 @@ export default function TryTheLookSection({
         </motion.div>
 
         {/* Continuous Depth-of-Field Runway Stage (Exact 00:04–00:09 Video Transition) */}
-        <div className="relative rounded-3xl bg-gradient-to-b from-[#F4F0E8] via-[#FAF8F5] to-[#EFEAE0] border border-[#E7E2D8] p-4 sm:p-8 min-h-[540px] flex flex-col lg:flex-row items-center gap-8 overflow-hidden">
+        <div className="relative rounded-3xl bg-gradient-to-b from-[#F4E9CF] via-[#FBF5E6] to-[#EFE0BA] border border-[#E4D3A9] p-4 sm:p-8 min-h-[540px] flex flex-col lg:flex-row items-center gap-8 overflow-hidden">
           {/* Studio Floor Spotlight Halo */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#E5DEC9]/55 to-transparent"
+            className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#E4D1A1]/55 to-transparent"
           />
 
           {/* Runway Silhouette Stage */}
@@ -225,8 +225,8 @@ export default function TryTheLookSection({
                               }}
                               className={`absolute -translate-x-1/2 -translate-y-1/2 w-9 h-9 rounded-full flex items-center justify-center text-xs font-semibold transition-transform duration-200 cursor-pointer ${
                                 isHotspotActive
-                                  ? 'bg-[#8E172E] text-white scale-115 shadow-lg ring-4 ring-white/90'
-                                  : 'bg-white/92 text-[#1A1614] hover:scale-110 shadow-md ring-2 ring-[#D9AF52]/70'
+                                  ? 'bg-[#111111] text-[#F5E2B3] scale-115 shadow-lg ring-4 ring-[#F5E4B8]/90'
+                                  : 'bg-[#FFFDF7]/92 text-[#111111] hover:scale-110 shadow-md ring-2 ring-[#D9AF52]/70'
                               }`}
                             >
                               {isHotspotActive && (
@@ -241,7 +241,7 @@ export default function TryTheLookSection({
                                     duration: 1.6,
                                     ease: 'easeOut',
                                   }}
-                                  className="absolute inset-0 rounded-full border-2 border-[#8E172E]"
+                                  className="absolute inset-0 rounded-full border-2 border-[#C9A34E]"
                                 />
                               )}
                               <span className="relative z-10">{pIdx + 1}</span>
@@ -266,11 +266,11 @@ export default function TryTheLookSection({
                     onClick={() => handleSelectLook(idx)}
                     whileHover={{ y: -8, scale: 1.02 }}
                     transition={{ type: 'spring', stiffness: 280, damping: 24 }}
-                    className={`group relative text-left bg-white/80 border border-[#E7E2D8] hover:border-[#8E172E]/50 rounded-2xl overflow-hidden shadow-xs hover:shadow-xl cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8E172E] ${
+                    className={`group relative text-left bg-[#FFFDF7]/90 border border-[#E4D3A9] hover:border-[#C9A34E] rounded-2xl overflow-hidden shadow-xs hover:shadow-xl cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A34E] ${
                       isOtherFocused ? 'opacity-40' : 'opacity-100'
                     }`}
                   >
-                    <div className="relative aspect-[3/4.1] w-full overflow-hidden bg-[#EFEBE3]">
+                    <div className="relative aspect-[3/4.1] w-full overflow-hidden bg-[#EFE4C7]">
                       <Image
                         src={look.image}
                         alt={`${look.name} silk saree lookbook portrait`}
@@ -291,13 +291,13 @@ export default function TryTheLookSection({
                       </div>
                     </div>
                     <div className="p-3.5 sm:p-4">
-                      <p className="text-xs text-[#6B625A] truncate">
+                      <p className="text-xs text-[#6B5D45] truncate">
                         {look.mood} · {look.pieces.length} pieces
                       </p>
-                      <h3 className="mt-0.5 font-serif text-xl font-semibold text-[#1A1614] group-hover:text-[#8E172E] transition-colors truncate">
+                      <h3 className="mt-0.5 font-serif text-xl font-semibold text-[#111111] group-hover:text-[#9A721E] transition-colors truncate">
                         {look.name}
                       </h3>
-                      <p className="mt-1 text-sm font-medium text-[#3D3631] tabular-nums">
+                      <p className="mt-1 text-sm font-medium text-[#524634] tabular-nums">
                         {FORMAT_INR(ensembleSum)}
                       </p>
                     </div>
@@ -316,23 +316,23 @@ export default function TryTheLookSection({
                 animate={{ opacity: 1, x: 0 }}
                 exit={{ opacity: 0, x: 24 }}
                 transition={{ duration: 0.32, ease: [0.16, 1, 0.3, 1] }}
-                className="relative z-20 w-full lg:w-[42%] bg-white border border-[#E7E2D8] rounded-2xl p-6 sm:p-7 shadow-lg flex flex-col justify-between"
+                className="relative z-20 w-full lg:w-[42%] bg-[#FFFDF7] border border-[#E4D3A9] rounded-2xl p-6 sm:p-7 shadow-lg flex flex-col justify-between"
               >
                 <div>
-                  <div className="text-xs text-[#6B625A] flex items-center gap-2">
+                  <div className="text-xs text-[#6B5D45] flex items-center gap-2">
                     <span>{selectedLook.mood}</span>
                     <span aria-hidden="true">·</span>
                     <span>{selectedLook.origin}</span>
                   </div>
-                  <h3 className="mt-1.5 font-serif text-3xl font-semibold text-[#1A1614]">
+                  <h3 className="mt-1.5 font-serif text-3xl font-semibold text-[#111111]">
                     {selectedLook.name}
                   </h3>
-                  <p className="mt-2 text-sm text-[#5E564F] leading-relaxed">
+                  <p className="mt-2 text-sm text-[#524634] leading-relaxed">
                     {selectedLook.description}
                   </p>
 
                   {/* Staggered Styled Pieces List */}
-                  <div className="mt-5 divide-y divide-[#EFEAE1]">
+                  <div className="mt-5 divide-y divide-[#EFE4C7]">
                     {selectedLook.pieces.map((piece, idx) => {
                       const isActive = activePieceId === piece.id;
                       const isJustAdded = recentlyAddedId === piece.id;
@@ -344,15 +344,15 @@ export default function TryTheLookSection({
                           transition={{ delay: 0.08 + idx * 0.05 }}
                           onMouseEnter={() => setActivePieceId(piece.id)}
                           className={`py-3.5 flex items-center justify-between gap-3 transition-colors rounded-lg px-2 -mx-2 ${
-                            isActive ? 'bg-[#FAF6EE]' : ''
+                            isActive ? 'bg-[#F5E9CC]/70' : ''
                           }`}
                         >
                           <div className="flex items-start gap-3 min-w-0">
                             <span
                               className={`mt-0.5 w-6 h-6 rounded-full text-xs font-semibold flex items-center justify-center shrink-0 transition-colors ${
                                 isActive
-                                  ? 'bg-[#8E172E] text-white'
-                                  : 'bg-[#F0EBE2] text-[#5E564F]'
+                                  ? 'bg-[#111111] text-[#F5E2B3]'
+                                  : 'bg-[#EFE0BA] text-[#524634]'
                               }`}
                             >
                               {idx + 1}
@@ -364,18 +364,18 @@ export default function TryTheLookSection({
                                   style={{ backgroundColor: piece.swatchColor }}
                                   aria-hidden="true"
                                 />
-                                <p className="text-sm font-semibold text-[#1A1614] truncate">
+                                <p className="text-sm font-semibold text-[#111111] truncate">
                                   {piece.name}
                                 </p>
                               </div>
-                              <p className="mt-0.5 text-xs text-[#6B625A]">
+                              <p className="mt-0.5 text-xs text-[#6B5D45]">
                                 {piece.category} · {piece.detail}
                               </p>
                             </div>
                           </div>
 
                           <div className="flex items-center gap-2.5 shrink-0">
-                            <span className="text-sm font-semibold text-[#1A1614] tabular-nums">
+                            <span className="text-sm font-semibold text-[#111111] tabular-nums">
                               {FORMAT_INR(piece.price)}
                             </span>
                             <button
@@ -383,8 +383,8 @@ export default function TryTheLookSection({
                               onClick={() => handleAddPiece(selectedLook, piece)}
                               className={`inline-flex items-center gap-1 px-3 py-1.5 text-xs font-medium rounded-full transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                                 isJustAdded
-                                  ? 'bg-[#16654B] text-white'
-                                  : 'bg-[#F3EFE8] text-[#1A1614] hover:bg-[#8E172E] hover:text-white'
+                                  ? 'bg-[#E8CC8A] text-[#111111]'
+                                  : 'bg-[#F4E9CF] text-[#111111] hover:bg-[#111111] hover:text-[#F5E2B3]'
                               }`}
                             >
                               {isJustAdded ? (
@@ -413,17 +413,17 @@ export default function TryTheLookSection({
                 </div>
 
                 {/* Complete Look Total & CTA */}
-                <div className="mt-6 pt-5 border-t border-[#E7E2D8] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div className="mt-6 pt-5 border-t border-[#E4D3A9] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <div>
-                    <p className="text-xs text-[#6B625A]">Complete Styled Look</p>
-                    <p className="text-xl font-semibold text-[#1A1614] tabular-nums">
+                    <p className="text-xs text-[#6B5D45]">Complete Styled Look</p>
+                    <p className="text-xl font-semibold text-[#111111] tabular-nums">
                       {FORMAT_INR(totalLookPrice)}
                     </p>
                   </div>
                   <button
                     type="button"
                     onClick={() => handleAddCompleteLook(selectedLook)}
-                    className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium text-white bg-[#8E172E] hover:bg-[#731124] rounded-full transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                    className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium text-[#F5E2B3] bg-[#111111] hover:bg-[#262119] rounded-full transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                   >
                     {recentlyAddedId === selectedLook.id ? (
                       <>

@@ -84,18 +84,18 @@ export default function DrapeAndMotionSection({
   return (
     <>
       {/* EDITORIAL FILMSTRIP BAND (Video 00:20 — Ten Silks, Ten Muses) */}
-      <section className="py-16 bg-[#F4F0E9] border-b border-[#E5DFD5] overflow-hidden">
+      <section className="py-16 bg-[#F4E9CF] border-b border-[#E4D3A9] overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-7 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
           <div>
-            <p className="text-xs font-medium tracking-[0.14em] text-[#8E172E] uppercase">
+            <p className="text-xs font-medium tracking-[0.14em] text-[#9A721E] uppercase">
               Ten Silks · Ten Muses
             </p>
-            <h2 className="mt-1 font-serif text-3xl sm:text-4xl font-medium text-[#1A1614]">
+            <h2 className="mt-1 font-serif text-3xl sm:text-4xl font-medium text-[#111111]">
               Every thread an{' '}
-              <span className="italic text-[#8E172E]">offering.</span>
+              <span className="italic text-[#9A721E]">offering.</span>
             </h2>
           </div>
-          <p className="text-sm text-[#6B625A]">
+          <p className="text-sm text-[#6B5D45]">
             Woven by hand · Draped for heirloom moments
           </p>
         </div>
@@ -136,14 +136,14 @@ export default function DrapeAndMotionSection({
       </section>
 
       {/* SECTION A: Feel the Drape — Living Slow-Motion Cinema Stage */}
-      <section className="py-20 sm:py-28 bg-[#FAF8F5] border-b border-[#E5DFD5]">
+      <section className="py-20 sm:py-28 bg-[#FBF5E6] border-b border-[#E4D3A9]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-xl mx-auto mb-12">
-            <p className="text-sm font-medium text-[#6B625A] mb-2">
+            <p className="text-sm font-medium text-[#6B5D45] mb-2">
               Campaign Film Lookbook
             </p>
-            <h2 className="font-serif text-4xl sm:text-5xl font-medium text-[#1A1614] tracking-tight">
-              Feel the <span className="italic text-[#8E172E]">drape</span>
+            <h2 className="font-serif text-4xl sm:text-5xl font-medium text-[#111111] tracking-tight">
+              Feel the <span className="italic text-[#9A721E]">drape</span>
             </h2>
           </div>
 
@@ -160,8 +160,8 @@ export default function DrapeAndMotionSection({
                     onClick={() => setActiveDrapeIdx(idx)}
                     className={`group relative aspect-[4/3] lg:aspect-auto lg:h-full min-h-[140px] rounded-2xl overflow-hidden border transition-all cursor-pointer text-left ${
                       isSelected
-                        ? 'border-[#8E172E] ring-2 ring-[#8E172E]/30 shadow-md'
-                        : 'border-[#DFD8CA] opacity-70 hover:opacity-100'
+                        ? 'border-[#111111] ring-2 ring-[#C9A34E]/50 shadow-md'
+                        : 'border-[#D6BE88] opacity-70 hover:opacity-100'
                     }`}
                   >
                     <Image
@@ -250,7 +250,7 @@ export default function DrapeAndMotionSection({
                     aria-label={
                       drapePlaying ? 'Pause drape motion' : 'Play drape motion'
                     }
-                    className="w-8 h-8 rounded-full bg-black/45 backdrop-blur-xs border border-white/25 text-white hover:bg-[#8E172E] flex items-center justify-center transition-colors shrink-0 cursor-pointer"
+                    className="w-8 h-8 rounded-full bg-black/55 backdrop-blur-xs border border-[#E8CC8A]/35 text-[#F5E2B3] hover:bg-[#E8CC8A] hover:text-[#111111] flex items-center justify-center transition-colors shrink-0 cursor-pointer"
                   >
                     {drapePlaying ? (
                       <Pause className="w-3.5 h-3.5" aria-hidden="true" />
@@ -292,7 +292,7 @@ export default function DrapeAndMotionSection({
                         });
                         triggerAdded(activeDrape.id);
                       }}
-                      className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-white bg-[#8E172E] hover:bg-[#731124] rounded-full transition-colors whitespace-nowrap shrink-0 cursor-pointer shadow-md"
+                      className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-[#111111] bg-[#F5E4B8] hover:bg-[#FCEEC8] rounded-full transition-colors whitespace-nowrap shrink-0 cursor-pointer shadow-md"
                     >
                       {addedKey === activeDrape.id ? (
                         <>
@@ -324,8 +324,8 @@ export default function DrapeAndMotionSection({
                     onClick={() => setActiveDrapeIdx(idx)}
                     className={`group relative aspect-[4/3] lg:aspect-auto lg:h-full min-h-[140px] rounded-2xl overflow-hidden border transition-all cursor-pointer text-left ${
                       isSelected
-                        ? 'border-[#8E172E] ring-2 ring-[#8E172E]/30 shadow-md'
-                        : 'border-[#DFD8CA] opacity-70 hover:opacity-100'
+                        ? 'border-[#111111] ring-2 ring-[#C9A34E]/50 shadow-md'
+                        : 'border-[#D6BE88] opacity-70 hover:opacity-100'
                     }`}
                   >
                     <Image
@@ -349,18 +349,18 @@ export default function DrapeAndMotionSection({
       </section>
 
       {/* SECTION B: Silk, in motion. — 3D Perspective Fanned Reels */}
-      <section className="py-20 sm:py-24 bg-[#F4F0E9] border-b border-[#E5DFD5] overflow-hidden">
+      <section className="py-20 sm:py-24 bg-[#F4E9CF] border-b border-[#E4D3A9] overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
             <div>
-              <p className="text-sm font-medium text-[#6B625A] mb-2">
+              <p className="text-sm font-medium text-[#6B5D45] mb-2">
                 The Muse Reels
               </p>
-              <h2 className="font-serif text-4xl sm:text-5xl font-medium text-[#1A1614] tracking-tight">
-                Silk, <span className="italic text-[#8E172E]">in motion.</span>
+              <h2 className="font-serif text-4xl sm:text-5xl font-medium text-[#111111] tracking-tight">
+                Silk, <span className="italic text-[#9A721E]">in motion.</span>
               </h2>
             </div>
-            <p className="text-sm text-[#5E564F]">
+            <p className="text-sm text-[#524634]">
               Tap any reel to enter the dark 3D coverflow showcase.
             </p>
           </div>
@@ -390,7 +390,7 @@ export default function DrapeAndMotionSection({
                     zIndex: 20,
                   }}
                   transition={{ type: 'spring', stiffness: 240, damping: 24 }}
-                  className="group relative aspect-[9/15] rounded-2xl overflow-hidden bg-[#1F1816] text-left shadow-md hover:shadow-2xl cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8E172E] will-change-transform"
+                  className="group relative aspect-[9/15] rounded-2xl overflow-hidden bg-[#111111] text-left shadow-md hover:shadow-2xl cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A34E] will-change-transform"
                 >
                   <Image
                     src={reel.image}
@@ -405,7 +405,7 @@ export default function DrapeAndMotionSection({
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/88 via-black/20 to-black/15" />
 
-                  <div className="absolute top-3.5 right-3.5 w-9 h-9 rounded-full bg-black/45 backdrop-blur-xs border border-white/30 text-white flex items-center justify-center group-hover:bg-[#8E172E] group-hover:scale-110 transition-all">
+                  <div className="absolute top-3.5 right-3.5 w-9 h-9 rounded-full bg-black/55 backdrop-blur-xs border border-[#E8CC8A]/40 text-[#F5E2B3] flex items-center justify-center group-hover:bg-[#E8CC8A] group-hover:text-[#111111] group-hover:scale-110 transition-all">
                     <Play
                       className="w-3.5 h-3.5 fill-current ml-0.5"
                       aria-hidden="true"
@@ -433,15 +433,15 @@ export default function DrapeAndMotionSection({
       {/* SECTION C: The Bridal Collection — Radiant Fanned Arch Semicircle */}
       <section
         id="bridal-collection"
-        className="py-20 sm:py-28 bg-[#FAF8F5] border-b border-[#E5DFD5] overflow-hidden"
+        className="py-20 sm:py-28 bg-[#FBF5E6] border-b border-[#E4D3A9] overflow-hidden"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <p className="text-sm font-medium text-[#6B625A] mb-2">
+            <p className="text-sm font-medium text-[#6B5D45] mb-2">
               Muhurtham · Sangeet · Reception
             </p>
-            <h2 className="font-serif text-4xl sm:text-5xl font-medium text-[#1A1614] tracking-tight">
-              The <span className="italic text-[#8E172E]">Bridal</span>{' '}
+            <h2 className="font-serif text-4xl sm:text-5xl font-medium text-[#111111] tracking-tight">
+              The <span className="italic text-[#9A721E]">Bridal</span>{' '}
               Collection
             </h2>
           </div>
@@ -450,7 +450,7 @@ export default function DrapeAndMotionSection({
           <div className="relative flex items-end justify-center gap-2 sm:gap-4 md:gap-5 max-w-5xl mx-auto px-2 py-4">
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[380px] h-[380px] rounded-full bg-radial from-[#E6BE67]/30 via-[#8E172E]/8 to-transparent blur-2xl"
+              className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[380px] h-[380px] rounded-full bg-radial from-[#E8CC8A]/40 via-[#111111]/8 to-transparent blur-2xl"
             />
 
             {BRIDAL_ARCHES.map((item, idx) => {
@@ -476,10 +476,10 @@ export default function DrapeAndMotionSection({
                     opacity: 1,
                   }}
                   transition={{ type: 'spring', stiffness: 230, damping: 24 }}
-                  className={`relative rounded-t-full overflow-hidden border-2 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8E172E] will-change-transform ${
+                  className={`relative rounded-t-full overflow-hidden border-2 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A34E] will-change-transform ${
                     isCenter
-                      ? 'w-[42%] sm:w-[245px] md:w-[276px] aspect-[3/4.2] border-[#D9AF52] shadow-[0_28px_65px_rgba(142,23,46,0.22)]'
-                      : 'w-[18%] sm:w-[140px] md:w-[175px] aspect-[3/4.2] border-[#E3DCCF] shadow-md'
+                      ? 'w-[42%] sm:w-[245px] md:w-[276px] aspect-[3/4.2] border-[#D9AF52] shadow-[0_28px_65px_rgba(17,17,17,0.28)]'
+                      : 'w-[18%] sm:w-[140px] md:w-[175px] aspect-[3/4.2] border-[#D6BE88] shadow-md'
                   }`}
                 >
                   <Image
@@ -515,13 +515,13 @@ export default function DrapeAndMotionSection({
               transition={{ duration: 0.24 }}
               className="mt-12 text-center max-w-lg mx-auto"
             >
-              <p className="text-xs text-[#6B625A]">
+              <p className="text-xs text-[#6B5D45]">
                 {activeBridal.ceremony} · {activeBridal.zariNote}
               </p>
-              <h3 className="mt-1.5 font-serif text-3xl font-semibold text-[#1A1614]">
+              <h3 className="mt-1.5 font-serif text-3xl font-semibold text-[#111111]">
                 {activeBridal.title}
               </h3>
-              <p className="mt-1 text-lg font-semibold text-[#8E172E] tabular-nums">
+              <p className="mt-1 text-lg font-semibold text-[#9A721E] tabular-nums">
                 {FORMAT_INR(activeBridal.price)}
               </p>
 
@@ -540,7 +540,7 @@ export default function DrapeAndMotionSection({
                     });
                     triggerAdded(activeBridal.id);
                   }}
-                  className="inline-flex items-center gap-2 px-7 py-3 text-sm font-medium text-white bg-[#8E172E] hover:bg-[#731124] rounded-full transition-colors cursor-pointer shadow-md"
+                  className="inline-flex items-center gap-2 px-7 py-3 text-sm font-medium text-[#F5E2B3] bg-[#111111] hover:bg-[#262119] rounded-full transition-colors cursor-pointer shadow-md"
                 >
                   {addedKey === activeBridal.id ? (
                     <>
@@ -716,7 +716,7 @@ export default function DrapeAndMotionSection({
                                 });
                                 triggerAdded(reel.id);
                               }}
-                              className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-medium text-white bg-[#8E172E] hover:bg-[#A81E38] rounded-full transition-colors cursor-pointer"
+                              className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-medium text-[#111111] bg-[#E8CC8A] hover:bg-[#F5E2B3] rounded-full transition-colors cursor-pointer"
                             >
                               {addedKey === reel.id ? (
                                 <>

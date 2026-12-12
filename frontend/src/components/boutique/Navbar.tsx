@@ -35,8 +35,8 @@ export default function Navbar({ bagCount, onOpenBag }: NavbarProps) {
     <header
       className={`fixed top-0 inset-x-0 z-40 transition-colors duration-200 ${
         scrolled
-          ? 'bg-[#6F1022]/95 backdrop-blur-md border-b border-white/10 shadow-sm'
-          : 'bg-gradient-to-b from-black/70 via-black/35 to-transparent'
+          ? 'bg-[#111111]/95 backdrop-blur-md border-b border-[#E8CC8A]/20 shadow-sm'
+          : 'bg-gradient-to-b from-black/75 via-black/35 to-transparent'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-8">
@@ -86,11 +86,11 @@ export default function Navbar({ bagCount, onOpenBag }: NavbarProps) {
             type="button"
             onClick={onOpenBag}
             aria-label={`Open shopping bag, ${bagCount} items`}
-            className="inline-flex items-center gap-2 px-4 py-2 text-xs sm:text-sm font-medium text-[#1A1614] bg-[#FAF8F5] hover:bg-white rounded-full transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5C169]"
+            className="inline-flex items-center gap-2 px-4 py-2 text-xs sm:text-sm font-medium text-[#111111] bg-[#F5E4B8] hover:bg-[#FCEEC8] rounded-full transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5C169]"
           >
-            <ShoppingBag className="w-4 h-4 text-[#8E172E]" aria-hidden="true" />
+            <ShoppingBag className="w-4 h-4 text-[#111111]" aria-hidden="true" />
             <span>Bag</span>
-            <span className="tabular-nums font-semibold text-[#8E172E]">
+            <span className="tabular-nums font-semibold text-[#7A5912]">
               ({bagCount})
             </span>
           </button>
@@ -120,7 +120,7 @@ export default function Navbar({ bagCount, onOpenBag }: NavbarProps) {
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.18 }}
             aria-label="Mobile"
-            className="md:hidden bg-[#6F1022] border-t border-white/10 px-6 py-4 flex flex-col gap-3"
+            className="md:hidden bg-[#111111] border-t border-[#E8CC8A]/20 px-6 py-4 flex flex-col gap-3"
           >
             {NAV_LINKS.map((link) => (
               <a

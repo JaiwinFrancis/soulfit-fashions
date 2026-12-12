@@ -6,6 +6,27 @@ import lookCrimsonBridal from '@/assets/images/look_crimson_bridal_saree_1796539
 import lookPeacockTeal from '@/assets/images/look_peacock_teal_saree_1796539843919.jpg';
 import lookRaniMagenta from '@/assets/images/look_rani_magenta_saree_1796539843850.jpg';
 import editorialDrapeMotion from '@/assets/images/editorial_drape_motion_1796539843852.jpg';
+import railSaree1 from '@/assets/rail/rail-saree-1.png';
+import railSaree2 from '@/assets/rail/rail-saree-2.png';
+import railSaree3 from '@/assets/rail/rail-saree-3.png';
+import railSaree4 from '@/assets/rail/rail-saree-4.png';
+import railSaree5 from '@/assets/rail/rail-saree-5.png';
+import railSaree6 from '@/assets/rail/rail-saree-6.png';
+import railSaree7 from '@/assets/rail/rail-saree-7.png';
+import railSaree8 from '@/assets/rail/rail-saree-8.png';
+import railSaree9 from '@/assets/rail/rail-saree-9.png';
+import railHalf1 from '@/assets/rail/rail-half-1.png';
+import railHalf2 from '@/assets/rail/rail-half-2.png';
+import railHalf3 from '@/assets/rail/rail-half-3.png';
+import railHalf4 from '@/assets/rail/rail-half-4.png';
+import railFull1 from '@/assets/rail/rail-full-1.png';
+import railFull2 from '@/assets/rail/rail-full-2.png';
+import railFull3 from '@/assets/rail/rail-full-3.png';
+import railFull4 from '@/assets/rail/rail-full-4.png';
+import railHalfsleeve1 from '@/assets/rail/rail-halfsleeve-1.png';
+import railHalfsleeve2 from '@/assets/rail/rail-halfsleeve-2.png';
+import railHalfsleeve3 from '@/assets/rail/rail-halfsleeve-3.png';
+import railHalfsleeve4 from '@/assets/rail/rail-halfsleeve-4.png';
 
 export const BOUTIQUE_IMAGES = {
   hero: heroSilkBoutique,
@@ -88,6 +109,7 @@ export interface RailGarment {
   tags?: ('Checked Sarees' | 'Zari & Brocade')[];
   origin: string;
   price: number;
+  image: StaticImageData;
   bodyColor: string;
   secondaryColor?: string;
   borderColor: string;
@@ -522,7 +544,7 @@ export const PICK_A_SILK_CARDS: PickSilkCard[] = [
 ];
 
 export const RAIL_GARMENTS: RailGarment[] = [
-  // 9 Silk Sarees (Matching Screenshot 5 exact palette & weaves)
+  // 9 Silk Sarees
   {
     id: 'rail-saree-1',
     name: 'Koorai Multicolor Check Kanjivaram',
@@ -530,6 +552,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     tags: ['Checked Sarees'],
     origin: 'Koorainadu',
     price: 32500,
+    image: railSaree1,
     bodyColor: '#E11D84',
     secondaryColor: '#F2B705',
     borderColor: '#C59A38',
@@ -544,6 +567,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     tags: ['Zari & Brocade'],
     origin: 'Kanchipuram',
     price: 36800,
+    image: railSaree2,
     bodyColor: '#1229B8',
     secondaryColor: '#0A1878',
     borderColor: '#C9A45A',
@@ -558,6 +582,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     tags: ['Zari & Brocade'],
     origin: 'Kanchipuram',
     price: 39400,
+    image: railSaree3,
     bodyColor: '#E4DDD1',
     secondaryColor: '#CFC4B2',
     borderColor: '#C2A369',
@@ -572,6 +597,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     tags: ['Checked Sarees'],
     origin: 'Koorainadu',
     price: 29800,
+    image: railSaree4,
     bodyColor: '#2E666E',
     secondaryColor: '#C8602E',
     borderColor: '#B89B32',
@@ -586,6 +612,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     tags: ['Zari & Brocade'],
     origin: 'Kanchipuram',
     price: 34900,
+    image: railSaree5,
     bodyColor: '#C90E7E',
     secondaryColor: '#8B0757',
     borderColor: '#D49F4A',
@@ -600,6 +627,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     tags: ['Zari & Brocade'],
     origin: 'Arni',
     price: 31200,
+    image: railSaree6,
     bodyColor: '#9E9314',
     secondaryColor: '#6D6509',
     borderColor: '#C4A62C',
@@ -613,6 +641,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     category: 'Silk Sarees',
     origin: 'Dharmavaram',
     price: 27600,
+    image: railSaree7,
     bodyColor: '#E2B41A',
     secondaryColor: '#A8323B',
     borderColor: '#D6A414',
@@ -627,6 +656,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     tags: ['Checked Sarees'],
     origin: 'Kanchipuram',
     price: 33400,
+    image: railSaree8,
     bodyColor: '#C88D16',
     secondaryColor: '#1E5E99',
     borderColor: '#D9A418',
@@ -641,6 +671,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     tags: ['Checked Sarees'],
     origin: 'Koorainadu',
     price: 28900,
+    image: railSaree9,
     bodyColor: '#DF1972',
     secondaryColor: '#F8ECF2',
     borderColor: '#76917E',
@@ -649,7 +680,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     craftNote: 'Crisp rani pink ivory check paired with sage silk border',
   },
 
-  // 4 Half Sarees (Matching Screenshot 4 exact 4 iconic sets)
+  // 4 Half Sarees
   {
     id: 'rail-half-1',
     name: 'Maragatham Emerald & Rani Half Saree',
@@ -657,6 +688,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     tags: ['Zari & Brocade'],
     origin: 'Kanchipuram',
     price: 26800,
+    image: railHalf1,
     bodyColor: '#0E6B4C',
     secondaryColor: '#E11268',
     borderColor: '#C99028',
@@ -671,6 +703,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     tags: ['Zari & Brocade'],
     origin: 'Kanchipuram',
     price: 27900,
+    image: railHalf2,
     bodyColor: '#1229BA',
     secondaryColor: '#E89B0C',
     borderColor: '#D49A24',
@@ -684,6 +717,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     category: 'Half Sarees',
     origin: 'Dharmavaram',
     price: 24500,
+    image: railHalf3,
     bodyColor: '#8E4A73',
     secondaryColor: '#DFC79E',
     borderColor: '#C4A16A',
@@ -697,6 +731,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     category: 'Half Sarees',
     origin: 'Arni',
     price: 25400,
+    image: railHalf4,
     bodyColor: '#146F7D',
     secondaryColor: '#E76B6B',
     borderColor: '#BFA270',
@@ -705,13 +740,14 @@ export const RAIL_GARMENTS: RailGarment[] = [
     craftNote: 'Deep peacock pleated skirt paired with coral rose silk voni',
   },
 
-  // 4 Full-Sleeve Blouses (Matching Screenshot 3 exact 4 full-sleeve designs)
+  // 4 Full-Sleeve Blouses
   {
     id: 'rail-full-1',
     name: 'Emerald Aari Full-Sleeve Blouse',
     category: 'Full-Sleeve Blouses',
     origin: 'Atelier Tailored',
     price: 8900,
+    image: railFull1,
     bodyColor: '#175948',
     borderColor: '#C9A24A',
     zariColor: '#F2D27C',
@@ -725,6 +761,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     category: 'Full-Sleeve Blouses',
     origin: 'Atelier Tailored',
     price: 9200,
+    image: railFull2,
     bodyColor: '#E30B63',
     borderColor: '#D4A042',
     zariColor: '#F5D57C',
@@ -738,6 +775,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     category: 'Full-Sleeve Blouses',
     origin: 'Atelier Tailored',
     price: 8600,
+    image: railFull3,
     bodyColor: '#4E5898',
     borderColor: '#C9C0D8',
     zariColor: '#E6DEC8',
@@ -751,6 +789,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     category: 'Full-Sleeve Blouses',
     origin: 'Atelier Tailored',
     price: 9400,
+    image: railFull4,
     bodyColor: '#0E5266',
     borderColor: '#C69D48',
     zariColor: '#F0D17E',
@@ -759,13 +798,14 @@ export const RAIL_GARMENTS: RailGarment[] = [
     craftNote: 'Tailored deep V-neck with fine zardosi piping & cuff trim',
   },
 
-  // 4 Half-Sleeve Blouses (Matching Screenshot 1 exact blouse lineup)
+  // 4 Half-Sleeve Blouses
   {
     id: 'rail-halfsleeve-1',
     name: 'Temple Emerald Aari Elbow Blouse',
     category: 'Half-Sleeve Blouses',
     origin: 'Atelier Tailored',
     price: 6800,
+    image: railHalfsleeve1,
     bodyColor: '#13543F',
     borderColor: '#D2A441',
     zariColor: '#F4D57A',
@@ -779,6 +819,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     category: 'Half-Sleeve Blouses',
     origin: 'Atelier Tailored',
     price: 6400,
+    image: railHalfsleeve2,
     bodyColor: '#DB0C47',
     borderColor: '#D8A33E',
     zariColor: '#F4D57A',
@@ -792,6 +833,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     category: 'Half-Sleeve Blouses',
     origin: 'Atelier Tailored',
     price: 6900,
+    image: railHalfsleeve3,
     bodyColor: '#1C287A',
     borderColor: '#C99B3B',
     zariColor: '#F3D47E',
@@ -805,6 +847,7 @@ export const RAIL_GARMENTS: RailGarment[] = [
     category: 'Half-Sleeve Blouses',
     origin: 'Atelier Tailored',
     price: 6500,
+    image: railHalfsleeve4,
     bodyColor: '#DE8F0B',
     borderColor: '#C86D14',
     zariColor: '#F7DC82',
